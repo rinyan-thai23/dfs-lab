@@ -1,0 +1,10 @@
+{
+  "name": "dfs-lab",
+  "private": true,
+  "type": "module",
+  "description": "DataForSEO で調べて記事を書く",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "dataforseo-mcp-server": "3.1.3"
+  }
+}
