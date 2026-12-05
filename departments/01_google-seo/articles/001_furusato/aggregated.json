@@ -108,5 +108,123 @@
   "始め方と時期": 2,
   "メリデメ落とし穴": 2,
   "unique": 15
+ },
+ "compare": {
+  "ふるさと納税": {
+   "rel": 100,
+   "yoy": -25
+  },
+  "楽天ふるさと納税": {
+   "rel": 16,
+   "yoy": -34
+  },
+  "さとふる": {
+   "rel": 11,
+   "yoy": -19
+  },
+  "ふるさとチョイス": {
+   "rel": 8,
+   "yoy": 1
+  }
+ },
+ "volume": {
+  "シミュレーション": {
+   "search_volume": 301000,
+   "competition_index": 52,
+   "cpc_usd": 0.3
+  },
+  "いつまで": {
+   "search_volume": 60500,
+   "competition_index": 12,
+   "cpc_usd": 0.62
+  },
+  "確定申告": {
+   "search_volume": 49500,
+   "competition_index": 18,
+   "cpc_usd": 0.53
+  },
+  "おすすめ": {
+   "search_volume": 40500,
+   "competition_index": 65,
+   "cpc_usd": 0.42
+  },
+  "やり方": {
+   "search_volume": 22200,
+   "competition_index": 45,
+   "cpc_usd": 0.35
+  },
+  "ランキング": {
+   "search_volume": 14800,
+   "competition_index": 59,
+   "cpc_usd": 0.47
+  },
+  "ポイント": {
+   "search_volume": 12100,
+   "competition_index": 28,
+   "cpc_usd": 1.26
+  },
+  "住民税": {
+   "search_volume": 9900,
+   "competition_index": 10,
+   "cpc_usd": 0.38
+  },
+  "還元率": {
+   "search_volume": 8100,
+   "competition_index": 25,
+   "cpc_usd": 0.37
+  },
+  "年収": {
+   "search_volume": 8100,
+   "competition_index": 30,
+   "cpc_usd": 0.43
+  },
+  "デメリット": {
+   "search_volume": 6600,
+   "competition_index": 1,
+   "cpc_usd": 0.92
+  },
+  "上限額": {
+   "search_volume": 4400,
+   "competition_index": 38,
+   "cpc_usd": 0.49
+  },
+  "控除額": {
+   "search_volume": 4400,
+   "competition_index": 28,
+   "cpc_usd": 0.47
+  },
+  "お米": {
+   "search_volume": 2400,
+   "competition_index": 67,
+   "cpc_usd": 0.55
+  },
+  "ワンストップ特例": {
+   "search_volume": 1900,
+   "competition_index": 38,
+   "cpc_usd": 0.66
+  },
+  "初めて": {
+   "search_volume": 590,
+   "competition_index": 48,
+   "cpc_usd": 0.35
+  },
+  "損": {
+   "search_volume": 480,
+   "competition_index": 2,
+   "cpc_usd": null
+  },
+  "12月": {
+   "search_volume": 320,
+   "competition_index": 5,
+   "cpc_usd": 0.08
+  },
+  "新社会人": {
+   "search_volume": 170,
+   "competition_index": 5,
+   "cpc_usd": 0.98
+  },
+  "(ふるさと納税のみ)": {
+   "search_volume": 1000000
+  }
  }
 }
