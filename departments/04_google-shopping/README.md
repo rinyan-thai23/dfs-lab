@@ -1,6 +1,6 @@
 # Googleショッピング分析
 
-- 元リスト：`dataforseo_research_examples_expanded.md` の 4章
+- 元リスト：`ideas.md`（このフォルダ内。元リストの） 4章
 - ここで作る記事は `articles/NNN_題材/` に置く（1記事＝1フォルダ）
 - 記事ごとに、まず「誰のための記事か」を1行で決める
 
