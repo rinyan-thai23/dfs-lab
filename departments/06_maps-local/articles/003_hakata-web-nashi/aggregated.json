@@ -1,0 +1,102 @@
+{
+ "整体": {
+  "n": 116,
+  "dropped": 19,
+  "noUrl": 12,
+  "portalOnly": 32,
+  "own": 72,
+  "noOwn": 38,
+  "unclaimed": 9,
+  "capped": false
+ },
+ "美容室": {
+  "n": 88,
+  "dropped": 9,
+  "noUrl": 11,
+  "portalOnly": 49,
+  "own": 28,
+  "noOwn": 68,
+  "unclaimed": 3,
+  "capped": true
+ },
+ "歯科医院": {
+  "n": 70,
+  "dropped": 15,
+  "noUrl": 14,
+  "portalOnly": 8,
+  "own": 48,
+  "noOwn": 31,
+  "unclaimed": 29,
+  "capped": true
+ },
+ "居酒屋": {
+  "n": 86,
+  "dropped": 6,
+  "noUrl": 16,
+  "portalOnly": 20,
+  "own": 50,
+  "noOwn": 42,
+  "unclaimed": 13,
+  "capped": true
+ },
+ "カフェ": {
+  "n": 88,
+  "dropped": 9,
+  "noUrl": 5,
+  "portalOnly": 14,
+  "own": 69,
+  "noOwn": 22,
+  "unclaimed": 13,
+  "capped": true
+ },
+ "ネイルサロン": {
+  "n": 79,
+  "dropped": 18,
+  "noUrl": 19,
+  "portalOnly": 39,
+  "own": 21,
+  "noOwn": 73,
+  "unclaimed": 10,
+  "capped": true
+ },
+ "学習塾": {
+  "n": 14,
+  "dropped": 13,
+  "noUrl": 2,
+  "portalOnly": 1,
+  "own": 11,
+  "noOwn": 21,
+  "unclaimed": 7,
+  "capped": false
+ },
+ "不動産": {
+  "n": 90,
+  "dropped": 4,
+  "noUrl": 12,
+  "portalOnly": 10,
+  "own": 68,
+  "noOwn": 24,
+  "unclaimed": 14,
+  "capped": true
+ },
+ "税理士事務所": {
+  "n": 93,
+  "dropped": 6,
+  "noUrl": 36,
+  "portalOnly": 7,
+  "own": 50,
+  "noOwn": 46,
+  "unclaimed": 56,
+  "capped": true
+ },
+ "動物病院": {
+  "n": 4,
+  "dropped": 5,
+  "noUrl": 1,
+  "portalOnly": 0,
+  "own": 3,
+  "noOwn": 25,
+  "unclaimed": 25,
+  "capped": false
+ }
+}
